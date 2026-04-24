@@ -1,0 +1,45 @@
+{
+  "name": "pi-fastboot",
+  "version": "1.0.0",
+  "description": "Make Pi startup feel close to PI_OFFLINE=1 while still letting npm-based extensions update",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "fastboot",
+    "startup",
+    "coding-agent",
+    "ai"
+  ],
+  "type": "module",
+  "main": "./index.ts",
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sting8k/pi-fastboot.git"
+  },
+  "homepage": "https://github.com/sting8k/pi-fastboot#readme",
+  "bugs": {
+    "url": "https://github.com/sting8k/pi-fastboot/issues"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@mariozechner/pi-coding-agent": "^0.52.8",
+    "@types/node": "^22.19.10",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
